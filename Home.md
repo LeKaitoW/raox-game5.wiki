@@ -7,7 +7,7 @@
 ![2016-10-28_23-39-46 2](https://cloud.githubusercontent.com/assets/5585202/19821906/8167f3e8-9d69-11e6-9d13-d7dc195bc23a.png)
 
 # Результаты
-![2016-10-28_23-33-33 2](https://cloud.githubusercontent.com/assets/5585202/19822003/f7a8007a-9d69-11e6-8596-8a7d76bfffc7.png)
+![2016-11-18_11-24-33 1](https://cloud.githubusercontent.com/assets/5585202/20423467/770999b0-ad81-11e6-85c0-0d9f937b5b4b.png)
 ![2016-10-28_23-33-50 3](https://cloud.githubusercontent.com/assets/5585202/19822098/6fdc6946-9d6a-11e6-81f3-39690b5dc82f.png)
 ![2016-10-28_23-34-24 2 3](https://cloud.githubusercontent.com/assets/5585202/19822370/ba07dedc-9d6b-11e6-990b-0aa2a6c80de3.png)
 ![2016-10-28_23-34-35](https://cloud.githubusercontent.com/assets/5585202/19822163/c2421c8a-9d6a-11e6-9736-207e832805fa.png)
